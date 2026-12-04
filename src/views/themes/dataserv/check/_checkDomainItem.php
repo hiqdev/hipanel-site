@@ -11,7 +11,7 @@ use yii\helpers\Url;
 $addToCartPath = '/site/add-to-cart-registration';
 $topcartUrl = '/cart/cart/topcart';
 
-$canBuyDomain = Yii::$app->user->isGuest || Yii::$app->user->can('domain.pay');
+$canBuyDomain = Yii::$app->user->isGuest || Yii::$app->user->can('domain.register');
 
 ?>
 
