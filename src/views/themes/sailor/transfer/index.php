@@ -223,9 +223,11 @@ $id = $model->id ?: 0;
                     <?= Yii::t('hipanel:site:transfer', 'More information on domain transfer process can be found on <a href="http://www.icann.org/en/resources/registrars/transfers">ICANN site</a> and especially in <a href="http://www.icann.org/en/resources/registrars/transfers/policy">Policy on Transfer of Registrations between Registrars</a>.') ?>
                 </p>
             </div>
+            <?php if (empty(Yii::$app->params['site.transfer.hideResellerPushNote'])) : ?>
             <p>
                 <?= Yii::t('hipanel:site:transfer', 'If the domain is one of the reseller registrar: EvoNames, the transfer of the domain inside the panel will be by means of the operation "push". ') ?>
             </p>
+            <?php endif ?>
             <p class="text-muted">
                 <b>*</b> <?= Yii::t('hipanel:site:transfer', 'Some registrars impose additional conditions to carry out the transfer. If you have carried out all of the suggested activities, but the domain transfer has not been initiated, please contact our technical support team for more assistance.') ?>
             </p>

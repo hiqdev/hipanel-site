@@ -12,6 +12,10 @@ return [
     'hipanel.notPanel'            => true,
     'hipanel.site.defaultTheme'   => 'dataserv',
 
+    // The Transfer page note that domains of the EvoNames reseller move by a "push";
+    // a brand that is not part of that reseller network hides it.
+    'site.transfer.hideResellerPushNote' => false,
+
     'api.demo.url'                => 'https://demo-api.hiqdev.com',
     'api.prod.url'                => 'https://api.hiqdev.com',
 ];
