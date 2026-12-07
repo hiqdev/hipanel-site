@@ -34,7 +34,6 @@ return [
                 'storages' => [
                     'hipanel-site' => [
                         'class' => \hiqdev\yii2\modules\pages\storage\FileSystemStorage::class,
-                        'fileSystem' => \creocoder\flysystem\LocalFilesystem::class,
                         'path' => '@hipanel/site/pages',
                     ],
                 ],
