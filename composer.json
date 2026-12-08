@@ -43,7 +43,6 @@
     ],
     "require": {
         "codemix/yii2-localeurls": "^1.4",
-        "creocoder/yii2-flysystem": "^0.8.1",
         "hiqdev/hisite": "dev-master",
         "hiqdev/hisite-module-news": "dev-master",
         "hiqdev/yii2-hiam-authclient": "dev-master",
